@@ -1,0 +1,6 @@
+{
+  "name": "Leslie Store - Streetwear & Urban Fashion",
+  "description": "Tienda de ropa urbana y streetwear exclusivo en El Roble, Puntarenas. Catálogo de prendas, combos, pedidos por WhatsApp y envíos a todo Costa Rica.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
